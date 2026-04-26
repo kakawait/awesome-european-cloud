@@ -11,6 +11,7 @@
     - [Email](#email)
     - [Marketing](#marketing)
   - [DaaS](#daas)
+  - [IAM](#iam)
   - [IaaS](#iaas)
   - [Maps](#maps)
   - [PaaS](#paas)
@@ -70,9 +71,14 @@ I'm a big fan of [_Awesome_ selfhosted](https://github.com/awesome-selfhosted/aw
 
 - [Shadow](https://shadow.tech/) - Your new PC is in the Cloud. Shadow is a high-end gaming PC accessible from all your devices to play the PC games you own :fr:.
 
+### IAM
+
+- [Cloud-IAM](https://cloud-iam.com/) - Managed Keycloak SaaS for identity and access management, hosted in Europe :fr:.
+
 ### IaaS
 
 - [Exoscale Cloud Hosting](https://www.exoscale.com/) - Datacenters in Germany, Austria & Switzerland :switzerland:.
+- [France Nuage](https://france-nuage.fr/) - Sovereign open-source cloud provider (compute, storage, Kubernetes) hosted in France :fr:.
 - [Hetzner Cloud](https://www.hetzner.com/cloud/) - Truly thrifty cloud hosting :de:.
 - [Infomaniak](https://www.infomaniak.com/en/hosting/dedicated-and-cloud-servers/cloud-server) - Linux or Windows SSD cloud server :switzerland:.
 - [Nua.ge](https://nua.ge/) - Nua.ge is an IaaS cloud service, designed for demanding and pragmatic users for whom performance is not synonymous with complexity :fr:.
