@@ -79,6 +79,7 @@ I'm a big fan of [_Awesome_ selfhosted](https://github.com/awesome-selfhosted/aw
 - [Outscale](https://en.outscale.com/) - Discover the Cloud, without limits and deploy your IT resources with agility in a legal framework that guarantees sovereignty over your data :fr:.
 - [OVH cloud](https://www.ovhcloud.com/en-ie/public-cloud/) - The OVHcloud Public Cloud offers you a large number of cloud solutions that are billed on a pay-as-you-go basis :fr:.
 - [Scaleway](https://www.scaleway.com/) - The Cloud that makes sense :fr:.
+- [NoctHost](https://nocthost.com/nocthost-cloud) - Estonian NVMe KVM cloud (Nocthost OU, AS218109) with European nodes in Amsterdam and Frankfurt, dual-stack IPv4/IPv6, and hourly billing.
 
 ### Maps
 
